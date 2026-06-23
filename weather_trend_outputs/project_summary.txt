@@ -1,0 +1,35 @@
+
+Weather Trend Forecasting Project Summary
+
+This project analyzed the Global Weather Repository dataset for the PM Accelerator Data Scientist / Analyst technical assessment.
+
+1. Data Cleaning and Preprocessing
+The dataset was checked for missing values, duplicate rows, outliers, and incorrect date formatting.
+Missing numerical values were handled using median imputation, while categorical missing values were handled using mode imputation.
+Outliers were detected using the IQR method and capped instead of deleted because extreme weather values may still contain meaningful information.
+Numerical columns were normalized using StandardScaler.
+
+2. Exploratory Data Analysis
+EDA was performed to study temperature trends, precipitation patterns, country-level weather differences, weather condition frequency, and correlations between weather variables.
+Visualizations were created for average daily temperature, average daily precipitation, hottest countries, rainiest countries, and weather-air quality correlations.
+
+3. Anomaly Detection
+Isolation Forest was used to detect unusual weather records.
+These anomalies may represent extreme weather events or unusual combinations of temperature, precipitation, humidity, wind, and pressure.
+
+4. Forecasting Models
+The project used multiple forecasting models:
+- Linear Regression
+- Random Forest Regressor
+- XGBoost Regressor
+- Weighted Ensemble Model
+
+The best model was Linear Regression, based on RMSE.
+Its RMSE was 0.597, MAE was 0.223, and R2 score was 0.939.
+
+5. Advanced Analysis
+The notebook also includes climate pattern analysis, air quality correlation analysis, feature importance using multiple methods, and spatial weather visualization using latitude and longitude.
+
+6. Final Insight
+The analysis shows that recent temperature behavior, rolling temperature averages, and weather variables such as humidity, precipitation, wind, and pressure can be useful for forecasting future average temperature trends.
+The ensemble approach provides a practical way to combine different model strengths.
