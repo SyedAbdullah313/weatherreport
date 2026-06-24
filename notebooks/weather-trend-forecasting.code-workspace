@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../weather_trend_outputs"
+		}
+	],
+	"settings": {}
+}
